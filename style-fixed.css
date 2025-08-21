@@ -1,0 +1,67 @@
+
+body {
+    background: url("images/pala.jpg") no-repeat center top;
+    background-size: cover;
+    background-attachment: scroll;
+    color: #e0e0e0;
+}
+
+h1, h2, h3, .title {
+    color: #ffffff;
+}
+
+p, .info .sub-title {
+    color: #bdbdbd;
+}
+
+.navbar .logo a span {
+    color: #f4c542;
+}
+
+.contact .contact-content .info .head {
+    color: #ffffff;
+}
+
+.contact .contact-content .info .sub-title {
+    color: #bdbdbd;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #cccccc;
+}
+
+.contact .right form .button button {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #f4c542;
+    background: #f4c542;
+    color: #111;
+    outline: none;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact .right form .button button:hover {
+    color: #f4c542;
+    background: none;
+}
+
+footer {
+    background: #111;
+    padding: 15px 23px;
+    color: #bdbdbd;
+    text-align: center;
+}
+
+footer span a {
+    color: #f4c542;
+    text-decoration: none;
+}
+
+footer span a:hover {
+    text-decoration: underline;
+}
